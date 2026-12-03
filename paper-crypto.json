@@ -1,17 +1,8 @@
 {
   "stream": "crypto",
-  "cash": 9413.116202902207,
+  "cash": 9796.141299462208,
   "startingCash": 10000,
-  "positions": {
-    "BCHUSD": {
-      "symbol": "BCH/USD",
-      "qty": 1.841704,
-      "avgPrice": 267.63036638895284,
-      "feesPaid": 0.9858,
-      "highWater": 292.92,
-      "lastPrice": 214.35
-    }
-  },
+  "positions": {},
   "closed": [
     {
       "symbol": "LTC/USD",
@@ -96,8 +87,20 @@
       "pnlPct": -12.55,
       "reason": "sell",
       "exitTime": "2026-11-13T02:26:47.989Z"
+    },
+    {
+      "symbol": "BCH/USD",
+      "qty": 1.841704,
+      "entryPrice": 267.63,
+      "exitPrice": 208.39,
+      "grossPnl": -109.1,
+      "fees": 1.75,
+      "pnl": -110.86,
+      "pnlPct": -22.14,
+      "reason": "sell",
+      "exitTime": "2026-12-03T21:22:15.769Z"
     }
   ],
-  "totalFees": 7.288200000000001,
+  "totalFees": 8.055800000000001,
   "createdAt": "2026-10-27T10:57:01.383Z"
 }
