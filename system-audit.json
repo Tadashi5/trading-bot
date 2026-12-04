@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-03T21:22:21.767Z",
+  "ranAt": "2026-12-04T10:56:45.194Z",
   "verdict": "WARN",
   "summary": "7 pass, 2 warn, 0 fail",
   "checks": [
@@ -26,7 +26,7 @@
     {
       "name": "Fear & Greed",
       "status": "PASS",
-      "detail": "value 13"
+      "detail": "value 6"
     },
     {
       "name": "Congress trades (FMP)",
@@ -36,7 +36,7 @@
     {
       "name": "Binance (crypto data)",
       "status": "PASS",
-      "detail": "BTC vol $6469M"
+      "detail": "BTC vol $6171M"
     },
     {
       "name": "Circuit breaker",
