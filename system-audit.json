@@ -1,17 +1,17 @@
 {
-  "ranAt": "2026-12-09T06:29:33.096Z",
+  "ranAt": "2026-12-10T10:12:03.131Z",
   "verdict": "WARN",
   "summary": "7 pass, 2 warn, 0 fail",
   "checks": [
     {
       "name": "Alpaca daily bars (indicators)",
       "status": "PASS",
-      "detail": "220 bars"
+      "detail": "221 bars"
     },
     {
       "name": "Alpaca snapshots (prices)",
       "status": "PASS",
-      "detail": "NVDA $130.59"
+      "detail": "NVDA $134.25"
     },
     {
       "name": "News sentiment",
@@ -36,7 +36,7 @@
     {
       "name": "Binance (crypto data)",
       "status": "PASS",
-      "detail": "BTC vol $1125M"
+      "detail": "BTC vol $2246M"
     },
     {
       "name": "Circuit breaker",
