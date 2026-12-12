@@ -1,6 +1,6 @@
 {
   "model": "holdv2",
-  "cash": 34.54424862623932,
+  "cash": 35.203690797101096,
   "startingCash": 10000,
   "invested": 9980,
   "positions": {
@@ -36,8 +36,8 @@
     }
   },
   "dividends": {
-    "received": 29.53424862623943,
-    "frankingCredits": 6.7832026858682966,
+    "received": 30.193690797101212,
+    "frankingCredits": 6.93463688032975,
     "history": []
   },
   "contributions": [
@@ -223,11 +223,16 @@
       "t": "2026-12-11T11:25:20.093Z",
       "system": 10016.85,
       "benchmark": 10055.5
+    },
+    {
+      "t": "2026-12-12T11:43:46.632Z",
+      "system": 10017.51,
+      "benchmark": 10056.75
     }
   ],
   "lastDcaDate": "2026-10-27T10:58:31.487Z",
-  "lastDivAccrual": "2026-12-11T11:25:20.419Z",
+  "lastDivAccrual": "2026-12-12T11:43:47.111Z",
   "createdAt": "2026-10-27T10:57:01.385Z",
   "fees": 15,
-  "lastScan": "2026-12-11T11:25:20.093Z"
+  "lastScan": "2026-12-12T11:43:46.632Z"
 }

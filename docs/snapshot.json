@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-11T11:25:21.477Z",
-  "totalValue": 29759.56,
-  "totalPnl": -240.44,
+  "ranAt": "2026-12-12T11:43:48.144Z",
+  "totalValue": 29760.22,
+  "totalPnl": -239.78000000000003,
   "totalReturn": -0.8,
   "readiness": "NOT READY",
   "annualised": -4.87,
@@ -11,11 +11,11 @@
       "name": "Boring ETF core",
       "emoji": "🧱",
       "active": true,
-      "value": 10016.85,
+      "value": 10017.51,
       "start": 10000,
-      "pnl": 16.85,
+      "pnl": 17.51,
       "fees": 15,
-      "ret": 0.17,
+      "ret": 0.18,
       "note": "30 div"
     },
     {
