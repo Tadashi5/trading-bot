@@ -8,31 +8,31 @@
       "units": 23.655694930043733,
       "costBasis": 147.66000366210938,
       "name": "Betashares Australia 200",
-      "lastPrice": 148.05999755859375
+      "lastPrice": 146.0399932861328
     },
     "VGS.AX": {
       "units": 18.562837898372052,
       "costBasis": 161.2899932861328,
       "name": "Vanguard Global Shares",
-      "lastPrice": 162.5
+      "lastPrice": 161.00999450683594
     },
     "GOLD.AX": {
       "units": 38.310941621072125,
       "costBasis": 52.099998474121094,
       "name": "Global X Physical Gold",
-      "lastPrice": 52.470001220703125
+      "lastPrice": 52.45000076293945
     },
     "VAS.AX": {
       "units": 9.134175182933339,
       "costBasis": 109.26000213623047,
       "name": "Vanguard Australian Shares",
-      "lastPrice": 109.56999969482422
+      "lastPrice": 108.25
     },
     "VGE.AX": {
       "units": 5.606741573033708,
       "costBasis": 89,
       "name": "Vanguard Emerging Markets",
-      "lastPrice": 89.18000030517578
+      "lastPrice": 89.91000366210938
     }
   },
   "dividends": {
@@ -233,11 +233,16 @@
       "t": "2026-12-15T15:56:12.331Z",
       "system": 10067.21,
       "benchmark": 10060.67
+    },
+    {
+      "t": "2026-12-16T09:42:56.478Z",
+      "system": 9983.03,
+      "benchmark": 10061.58
     }
   ],
   "lastDcaDate": "2026-10-27T10:58:31.487Z",
   "lastDivAccrual": "2026-12-15T15:56:12.697Z",
   "createdAt": "2026-10-27T10:57:01.385Z",
   "fees": 15,
-  "lastScan": "2026-12-15T15:56:12.331Z"
+  "lastScan": "2026-12-16T09:42:56.478Z"
 }
