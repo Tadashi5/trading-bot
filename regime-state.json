@@ -1,17 +1,17 @@
 {
   "crypto": {
     "riskOn": false,
-    "price": 43835.18,
-    "sma200": 69326.1,
-    "pctFromMA": -36.8,
+    "price": 44922.98,
+    "sma200": 69183.35,
+    "pctFromMA": -35.1,
     "since": "2026-11-13T02:26:40.433Z"
   },
   "stocks": {
     "riskOn": false,
-    "price": 697.43,
-    "sma200": 735.39,
-    "pctFromMA": -5.2,
+    "price": 688.57,
+    "sma200": 735.4,
+    "pctFromMA": -6.4,
     "since": "2026-11-20T02:51:50.925Z"
   },
-  "updatedAt": "2026-12-16T09:42:50.253Z"
+  "updatedAt": "2026-12-17T02:04:34.665Z"
 }
