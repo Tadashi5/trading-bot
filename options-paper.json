@@ -1,57 +1,57 @@
 {
-  "cash": 8681.069999999969,
+  "cash": 8714.829999999964,
   "startingBalance": 10000,
-  "reserved": 2700,
+  "reserved": 3300,
   "openPuts": {
     "NIO": {
-      "strike": 2,
-      "expiry": "2026-12-18",
-      "premium": 3,
+      "strike": 2.5,
+      "expiry": "2026-12-31",
+      "premium": 13,
       "contracts": 1,
-      "occ": "NIO261218P00002000"
+      "occ": "NIO261231P00002500"
     },
     "F": {
       "strike": 10.5,
-      "expiry": "2026-12-18",
-      "premium": 3,
+      "expiry": "2026-12-31",
+      "premium": 4,
       "contracts": 1,
-      "occ": "F261218P00010500"
+      "occ": "F261231P00010500"
     },
     "PLUG": {
       "strike": 1,
-      "expiry": "2026-12-18",
+      "expiry": "2026-12-31",
       "premium": 1,
       "contracts": 1,
-      "occ": "PLUG261218P00001000"
+      "occ": "PLUG261231P00001000"
     },
-    "VALE": {
-      "strike": 9,
-      "expiry": "2026-12-18",
-      "premium": 1,
+    "XPEV": {
+      "strike": 8,
+      "expiry": "2026-12-31",
+      "premium": 9,
       "contracts": 1,
-      "occ": "VALE261218P00009000"
+      "occ": "XPEV261231P00008000"
     },
-    "RIG": {
-      "strike": 4.5,
-      "expiry": "2026-12-18",
+    "AAL": {
+      "strike": 11,
+      "expiry": "2026-12-31",
       "premium": 1,
       "contracts": 1,
-      "occ": "RIG261218P00004500"
+      "occ": "AAL261231P00011000"
     }
   },
   "openCalls": {
     "SOFI": {
       "strike": 14,
-      "expiry": "2026-12-18",
+      "expiry": "2026-12-31",
       "premium": 6,
-      "occ": "SOFI261218C00014000"
+      "occ": "SOFI261231C00014000"
     }
   },
   "stock": {
     "SOFI": {
       "shares": 100,
       "costBasis": 14,
-      "lastPrice": 12.655
+      "lastPrice": 12.62
     }
   },
   "closedTrades": [
@@ -343,10 +343,58 @@
       "premium": 3,
       "pnl": 3,
       "exit": "2026-12-11T11:25:20.420Z"
+    },
+    {
+      "ticker": "NIO",
+      "type": "put-expired",
+      "strike": 2,
+      "premium": 3,
+      "pnl": 3,
+      "exit": "2026-12-18T01:15:35.212Z"
+    },
+    {
+      "ticker": "F",
+      "type": "put-expired",
+      "strike": 10.5,
+      "premium": 3,
+      "pnl": 3,
+      "exit": "2026-12-18T01:15:35.212Z"
+    },
+    {
+      "ticker": "PLUG",
+      "type": "put-expired",
+      "strike": 1,
+      "premium": 1,
+      "pnl": 1,
+      "exit": "2026-12-18T01:15:35.212Z"
+    },
+    {
+      "ticker": "VALE",
+      "type": "put-expired",
+      "strike": 9,
+      "premium": 1,
+      "pnl": 1,
+      "exit": "2026-12-18T01:15:35.212Z"
+    },
+    {
+      "ticker": "RIG",
+      "type": "put-expired",
+      "strike": 4.5,
+      "premium": 1,
+      "pnl": 1,
+      "exit": "2026-12-18T01:15:35.212Z"
+    },
+    {
+      "ticker": "SOFI",
+      "type": "call-expired",
+      "strike": 14,
+      "premium": 6,
+      "pnl": 6,
+      "exit": "2026-12-18T01:15:35.212Z"
     }
   ],
-  "premiumCollected": 183,
+  "premiumCollected": 217,
   "createdAt": "2026-10-27T10:57:01.387Z",
-  "lastScan": "2026-12-17T02:04:41.106Z",
-  "fees": 1.93
+  "lastScan": "2026-12-18T01:15:35.212Z",
+  "fees": 2.17
 }
