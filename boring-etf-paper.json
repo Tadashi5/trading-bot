@@ -1,6 +1,6 @@
 {
   "model": "holdv2",
-  "cash": 39.46106590197798,
+  "cash": 41.490420844604884,
   "startingCash": 10000,
   "invested": 9980,
   "positions": {
@@ -8,36 +8,36 @@
       "units": 23.655694930043733,
       "costBasis": 147.66000366210938,
       "name": "Betashares Australia 200",
-      "lastPrice": 147.11000061035156
+      "lastPrice": 148.60000610351562
     },
     "VGS.AX": {
       "units": 18.562837898372052,
       "costBasis": 161.2899932861328,
       "name": "Vanguard Global Shares",
-      "lastPrice": 164.44000244140625
+      "lastPrice": 167.75999450683594
     },
     "GOLD.AX": {
       "units": 38.310941621072125,
       "costBasis": 52.099998474121094,
       "name": "Global X Physical Gold",
-      "lastPrice": 51.91999816894531
+      "lastPrice": 50.86000061035156
     },
     "VAS.AX": {
       "units": 9.134175182933339,
       "costBasis": 109.26000213623047,
       "name": "Vanguard Australian Shares",
-      "lastPrice": 109.08000183105469
+      "lastPrice": 110.22000122070312
     },
     "VGE.AX": {
       "units": 5.606741573033708,
       "costBasis": 89,
       "name": "Vanguard Emerging Markets",
-      "lastPrice": 90.44000244140625
+      "lastPrice": 91.06999969482422
     }
   },
   "dividends": {
-    "received": 34.451065901978104,
-    "frankingCredits": 7.907032544830026,
+    "received": 36.48042084460501,
+    "frankingCredits": 8.36825784812818,
     "history": []
   },
   "contributions": [
@@ -253,11 +253,16 @@
       "t": "2026-12-19T01:02:26.128Z",
       "system": 10064.46,
       "benchmark": 10064.83
+    },
+    {
+      "t": "2026-12-22T03:03:30.754Z",
+      "system": 10136.7,
+      "benchmark": 10068.64
     }
   ],
   "lastDcaDate": "2026-10-27T10:58:31.487Z",
-  "lastDivAccrual": "2026-12-19T01:02:26.480Z",
+  "lastDivAccrual": "2026-12-22T03:03:31.137Z",
   "createdAt": "2026-10-27T10:57:01.385Z",
   "fees": 15,
-  "lastScan": "2026-12-19T01:02:26.128Z"
+  "lastScan": "2026-12-22T03:03:30.754Z"
 }
