@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-22T03:03:32.139Z",
+  "ranAt": "2026-12-23T01:58:33.636Z",
   "verdict": "WARN",
   "summary": "7 pass, 2 warn, 0 fail",
   "checks": [
@@ -11,7 +11,7 @@
     {
       "name": "Alpaca snapshots (prices)",
       "status": "PASS",
-      "detail": "NVDA $141.3"
+      "detail": "NVDA $135.15"
     },
     {
       "name": "News sentiment",
@@ -26,7 +26,7 @@
     {
       "name": "Fear & Greed",
       "status": "PASS",
-      "detail": "value 12"
+      "detail": "value 10"
     },
     {
       "name": "Congress trades (FMP)",
@@ -36,7 +36,7 @@
     {
       "name": "Binance (crypto data)",
       "status": "PASS",
-      "detail": "BTC vol $954M"
+      "detail": "BTC vol $1595M"
     },
     {
       "name": "Circuit breaker",
