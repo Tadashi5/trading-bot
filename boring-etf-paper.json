@@ -14,25 +14,25 @@
       "units": 18.562837898372052,
       "costBasis": 161.2899932861328,
       "name": "Vanguard Global Shares",
-      "lastPrice": 168.00999450683594
+      "lastPrice": 168
     },
     "GOLD.AX": {
       "units": 38.310941621072125,
       "costBasis": 52.099998474121094,
       "name": "Global X Physical Gold",
-      "lastPrice": 50.810001373291016
+      "lastPrice": 50.849998474121094
     },
     "VAS.AX": {
       "units": 9.134175182933339,
       "costBasis": 109.26000213623047,
       "name": "Vanguard Australian Shares",
-      "lastPrice": 112.06999969482422
+      "lastPrice": 112.12000274658203
     },
     "VGE.AX": {
       "units": 5.606741573033708,
       "costBasis": 89,
       "name": "Vanguard Emerging Markets",
-      "lastPrice": 90.11000061035156
+      "lastPrice": 90.18000030517578
     }
   },
   "dividends": {
@@ -268,11 +268,16 @@
       "t": "2026-12-24T02:17:13.272Z",
       "system": 10214.46,
       "benchmark": 10071.06
+    },
+    {
+      "t": "2026-12-25T02:12:28.798Z",
+      "system": 10216.66,
+      "benchmark": 10072.29
     }
   ],
   "lastDcaDate": "2026-10-27T10:58:31.487Z",
   "lastDivAccrual": "2026-12-24T02:17:13.576Z",
   "createdAt": "2026-10-27T10:57:01.385Z",
   "fees": 15,
-  "lastScan": "2026-12-24T02:17:13.272Z"
+  "lastScan": "2026-12-25T02:12:28.798Z"
 }
