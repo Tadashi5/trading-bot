@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-25T02:12:30.572Z",
+  "ranAt": "2026-12-26T02:03:36.285Z",
   "verdict": "WARN",
   "summary": "7 pass, 2 warn, 0 fail",
   "checks": [
@@ -36,7 +36,7 @@
     {
       "name": "Binance (crypto data)",
       "status": "PASS",
-      "detail": "BTC vol $1512M"
+      "detail": "BTC vol $1166M"
     },
     {
       "name": "Circuit breaker",
