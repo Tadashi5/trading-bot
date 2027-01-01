@@ -1,7 +1,7 @@
 {
-  "cash": 8719.709999999961,
+  "cash": 8726.62999999996,
   "startingBalance": 10000,
-  "reserved": 1200,
+  "reserved": 2300,
   "openPuts": {
     "PLUG": {
       "strike": 1,
@@ -16,6 +16,20 @@
       "premium": 3,
       "contracts": 1,
       "occ": "AAL270108P00011000"
+    },
+    "NIO": {
+      "strike": 2.5,
+      "expiry": "2027-01-08",
+      "premium": 2,
+      "contracts": 1,
+      "occ": "NIO270108P00002500"
+    },
+    "XPEV": {
+      "strike": 8.5,
+      "expiry": "2027-01-08",
+      "premium": 5,
+      "contracts": 1,
+      "occ": "XPEV270108P00008500"
     }
   },
   "openCalls": {
@@ -420,8 +434,8 @@
       "exit": "2026-12-31T02:13:24.514Z"
     }
   ],
-  "premiumCollected": 222,
+  "premiumCollected": 229,
   "createdAt": "2026-10-27T10:57:01.387Z",
-  "lastScan": "2026-12-31T02:13:24.514Z",
-  "fees": 2.29
+  "lastScan": "2027-01-01T02:29:32.921Z",
+  "fees": 2.37
 }

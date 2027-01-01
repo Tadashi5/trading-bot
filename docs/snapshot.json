@@ -1,33 +1,33 @@
 {
-  "ranAt": "2026-12-31T02:13:26.540Z",
-  "totalValue": 29950.01,
-  "totalPnl": -49.99000000000001,
-  "totalReturn": -0.17,
+  "ranAt": "2027-01-01T02:29:36.668Z",
+  "totalValue": 29961.75,
+  "totalPnl": -38.25000000000003,
+  "totalReturn": -0.13,
   "readiness": "NOT READY",
-  "annualised": -1.03,
+  "annualised": -0.79,
   "rows": [
     {
       "key": "etf",
       "name": "Boring ETF core",
       "emoji": "🧱",
       "active": true,
-      "value": 10164.16,
+      "value": 10168.98,
       "start": 10000,
-      "pnl": 164.16,
+      "pnl": 168.98,
       "fees": 15,
-      "ret": 1.64,
-      "note": "42 div"
+      "ret": 1.69,
+      "note": "43 div"
     },
     {
       "key": "options",
       "name": "Options wheel",
       "emoji": "🎯",
       "active": true,
-      "value": 9989.71,
+      "value": 9996.63,
       "start": 10000,
-      "pnl": -10.29,
-      "fees": 2.29,
-      "ret": -0.1
+      "pnl": -3.37,
+      "fees": 2.37,
+      "ret": -0.03
     },
     {
       "key": "crypto",
