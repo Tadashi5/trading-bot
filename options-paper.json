@@ -1,7 +1,7 @@
 {
-  "cash": 8726.62999999996,
+  "cash": 8730.589999999958,
   "startingBalance": 10000,
-  "reserved": 2300,
+  "reserved": 3400,
   "openPuts": {
     "PLUG": {
       "strike": 1,
@@ -30,6 +30,13 @@
       "premium": 5,
       "contracts": 1,
       "occ": "XPEV270108P00008500"
+    },
+    "F": {
+      "strike": 11,
+      "expiry": "2027-01-15",
+      "premium": 4,
+      "contracts": 1,
+      "occ": "F270115P00011000"
     }
   },
   "openCalls": {
@@ -434,8 +441,8 @@
       "exit": "2026-12-31T02:13:24.514Z"
     }
   ],
-  "premiumCollected": 229,
+  "premiumCollected": 233,
   "createdAt": "2026-10-27T10:57:01.387Z",
-  "lastScan": "2027-01-01T02:29:32.921Z",
-  "fees": 2.37
+  "lastScan": "2027-01-02T02:27:31.817Z",
+  "fees": 2.41
 }

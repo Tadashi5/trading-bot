@@ -1,10 +1,10 @@
 {
-  "ranAt": "2027-01-01T02:29:36.668Z",
-  "totalValue": 29961.75,
-  "totalPnl": -38.25000000000003,
-  "totalReturn": -0.13,
+  "ranAt": "2027-01-02T02:27:32.550Z",
+  "totalValue": 29965.71,
+  "totalPnl": -34.29000000000002,
+  "totalReturn": -0.11,
   "readiness": "NOT READY",
-  "annualised": -0.79,
+  "annualised": -0.67,
   "rows": [
     {
       "key": "etf",
@@ -23,11 +23,11 @@
       "name": "Options wheel",
       "emoji": "🎯",
       "active": true,
-      "value": 9996.63,
+      "value": 10000.59,
       "start": 10000,
-      "pnl": -3.37,
-      "fees": 2.37,
-      "ret": -0.03
+      "pnl": 0.59,
+      "fees": 2.41,
+      "ret": 0.01
     },
     {
       "key": "crypto",
